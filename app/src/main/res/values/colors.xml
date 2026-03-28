@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brighter & Vibrant Palette -->
+    <color name="background_soft">#FFFFFF</color> <!-- Putih Murni untuk kesan cerah -->
+    <color name="surface_soft">#F1F8E9</color>    <!-- Hijau Sangat Muda untuk elemen pendukung -->
+
+    <color name="primary">#4CAF50</color>         <!-- Hijau Lebih Cerah & Segar -->
+    <color name="primary_variant">#388E3C</color>
+    <color name="primary_light">#C8E6C9</color>   <!-- Added this missing color -->
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Shadow Colors -->
+    <color name="shadow_dark">#CFD8DC</color>
+    <color name="shadow_light">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_main">#212121</color>       <!-- Hitam Abu-abu (Lebih Kontras) -->
+    <color name="text_sub">#757575</color>        <!-- Abu-abu Sedang -->
+
+    <!-- Accent Colors (Vibrant) -->
+    <color name="pemasukan">#2E7D32</color>       <!-- Hijau Tua (Kontras di Putih) -->
+    <color name="pengeluaran">#FF1744</color>      <!-- Merah Jauh Lebih Cerah & Neon -->
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Compatibility Aliases -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F1F8E9</color>
+    <color name="text_supporting">#757575</color>
+    <color name="royal_blue">#212121</color>
+</resources>
